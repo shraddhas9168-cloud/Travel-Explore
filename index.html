@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Travel<span>Explore.</span></h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Explore The World</h1>
+            <p>Discover beautiful places and make unforgettable memories.</p>
+            <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search">
+        <h2>Find Your Destination</h2>
+        <input type="text" id="searchInput"
+        placeholder="Search places...">
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+        <h2>Popular Destinations</h2>
+
+        <div class="destination-container">
+
+            <div class="card" data-name="manali">
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600" alt="Manali">
+                <h3>Manali</h3>
+                <p>Experience beautiful mountains and snowfall.</p>
+                <button onclick="showDetails('Manali')">Explore More</button>
+            </div>
+
+            <div class="card" data-name="goa">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Goa">
+                <h3>Goa</h3>
+                <p>Enjoy beaches, sunsets and amazing views.</p>
+                <button onclick="showDetails('Goa')">Explore More</button>
+            </div>
+
+            <div class="card" data-name="jaipur">
+                <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=600" alt="Jaipur">
+                <h3>Jaipur</h3>
+                <p>Explore royal palaces and historical places.</p>
+                <button onclick="showDetails('Jaipur')">Explore More</button>
+            </div>
+
+            <div class="card" data-name="kerala">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600" alt="Kerala">
+                <h3>Kerala</h3>
+                <p>Discover greenery, nature and peaceful backwaters.</p>
+                <button onclick="showDetails('Kerala')">Explore More</button>
+            </div>
+
+        </div>
+        <p id="noResults" hidden>No destinations found.</p>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Travel Explore</h2>
+        <p>
+            Travel Explore helps people discover amazing destinations,
+            explore different cultures and find inspiration for their
+            next adventure.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: travelexplore@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Travel Explore | Explore. Discover. Experience.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

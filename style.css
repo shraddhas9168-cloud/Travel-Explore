@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fa;
+    color: #222;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+nav h2 {
+    color: #126b65;
+}
+
+nav span {
+    color: #f39c12;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Hero */
+.hero {
+    height: 450px;
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #f39c12;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Search */
+.search {
+    text-align: center;
+    padding: 45px 20px 15px;
+}
+
+.search input {
+    margin-top: 20px;
+    padding: 13px;
+    width: 80%;
+    max-width: 450px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Destinations */
+.destinations {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.destinations h2 {
+    margin-bottom: 30px;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.1);
+    padding-bottom: 20px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 12px;
+    color: #666;
+}
+
+.card button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #126b65;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* About and Contact */
+.about, .contact {
+    text-align: center;
+    padding: 50px 15%;
+    line-height: 1.8;
+}
+
+.about {
+    background: #e4f2ef;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #126b65;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
